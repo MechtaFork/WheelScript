@@ -6,9 +6,9 @@
 
 **Turns a racing wheel into a mouse and a keyboard - or into a virtual Xbox gamepad. For games that do not understand a wheel: steering moves the camera, pedals press keys, buttons and the shifter do whatever you map them to.**
 
-[Download for Windows](https://github.com/ALEXalesha/WheelScript/releases/latest) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
+[Download for Windows](https://github.com/MechtaFork/WheelScript/releases/latest) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/WheelScript)](https://github.com/ALEXalesha/WheelScript/releases/latest) [![CI](https://github.com/ALEXalesha/WheelScript/actions/workflows/ci.yml/badge.svg)](https://github.com/ALEXalesha/WheelScript/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/WheelScript)](https://github.com/MechtaFork/WheelScript/releases/latest) [![CI](https://github.com/MechtaFork/WheelScript/actions/workflows/ci.yml/badge.svg)](https://github.com/MechtaFork/WheelScript/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -38,7 +38,7 @@ Tested on a **PXN V9 Gen 2** (with the shifter); it works with any wheel, joysti
 
 ## Install
 
-Builds are on the [releases page](https://github.com/ALEXalesha/WheelScript/releases/latest).
+Builds are on the [releases page](https://github.com/MechtaFork/WheelScript/releases/latest).
 
 | File | Where the settings live |
 | --- | --- |

@@ -6,9 +6,9 @@
 
 **Превращает игровой руль в мышь и клавиатуру - или в виртуальный геймпад Xbox. Для игр, которые руль не понимают: поворот крутит камеру, педали жмут клавиши, кнопки и коробка передач делают что угодно.**
 
-[Скачать для Windows](https://github.com/ALEXalesha/WheelScript/releases/latest) &nbsp;·&nbsp; [English version of this file](README.md)
+[Скачать для Windows](https://github.com/MechtaFork/WheelScript/releases/latest) &nbsp;·&nbsp; [English version of this file](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/WheelScript)](https://github.com/ALEXalesha/WheelScript/releases/latest) [![CI](https://github.com/ALEXalesha/WheelScript/actions/workflows/ci.yml/badge.svg)](https://github.com/ALEXalesha/WheelScript/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/WheelScript)](https://github.com/MechtaFork/WheelScript/releases/latest) [![CI](https://github.com/MechtaFork/WheelScript/actions/workflows/ci.yml/badge.svg)](https://github.com/MechtaFork/WheelScript/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
